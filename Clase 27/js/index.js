@@ -90,10 +90,10 @@ console.log(`Hola, me llamo ${APELLIDO}, y tengo ${age} años.`)
 Suma
 Resta
 Multiplicación *
-División 
+División /
 Módulo %
-Incremento ++ 
-Decremento --
+Incremento ++ le suma uno al valor que sea
+Decremento -- resta uno al valor que sea 
 Exponente ej 2**5 
 */
 
@@ -112,5 +112,4 @@ Asig. multiplicacion
 Asig. division
 Asig. módulo
 */
-
 
