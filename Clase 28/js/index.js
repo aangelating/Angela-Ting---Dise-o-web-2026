@@ -1,5 +1,5 @@
 /* OPERADORES COMPARACIÓN 
-igual =
+igual ==
 Estrict. Igual === siempre da un resultado true o false en este caso 5=="5"//true se compara si un numero es igual a otro numero aunque los tipos de datos sean distintos. 
 No igual != siempre da un resultado true o false. Se compara si un numero es igual al otro caso: 5!="5"// false
 Estrict. no igual !== se compara si es estrictamente distinto a otro. 
