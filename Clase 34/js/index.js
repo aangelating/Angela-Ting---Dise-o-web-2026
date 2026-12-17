@@ -76,13 +76,17 @@ gallery-grid
  let uploadButton = document.getElementById('upload')
  let galleryGrid  = document.getElementById('gallery-grid')
 
- let gallery = []
+ let gallery = JSON.parse(localStorage.getItem('saved-gallery')) ? JSON.parse(localStorage.getItem('saved-gallery')) : []
+ createGallery() 
 
+
+ //? pregunta si es true 
  uploadButton.addEventListener('click', (e) => {
     e.preventDefault()
 
     if (imageInput.value != '') {
-        gallery.push(imageInput.value)
+        gallery.push(imageInput.value) //aqui guardar porque el array cambia
+        localStorage.setItem('saved-gallery', JSON.stringify(gallery))
         createGallery()
     } else { 
         alert('Pon una imagen')
